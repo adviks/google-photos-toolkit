@@ -1,5 +1,14 @@
 # Google Photos Toolkit
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+
+```bash
+git clone https://github.com/adviks/gphotos-tools.git
+cd gphotos-tools
+pip install piexif mutagen Pillow
+```
+
 I built these scripts because I got tired of fighting with Google Takeout. The ZIPs come down, the metadata is in those annoying `.json` sidecars, nothing has proper dates, and your photos are just a mess of random filenames. These scripts fix all that.
 
 ## Before you start
